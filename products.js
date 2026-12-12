@@ -3,9 +3,9 @@ window.SITE = {
   brand: {
     name: "AEVYN",
     tagline: "Software & digital products",
-    email: "hello@yourdomain.com",            // <- your real email
+    email: "aevynstudio@gmail.com",            // <- your real email
     socials: [                                 // <- add your URLs; empty ones are hidden
-      { label: "Instagram", url: "" },
+      { label: "Instagram", url: "https://www.instagram.com/aevyn.studio/" },
       { label: "YouTube",   url: "" },
       { label: "X",         url: "" },
       { label: "GitHub",    url: "" }
@@ -28,9 +28,9 @@ window.SITE = {
       status: "Available",
       downloads: [
         { platform: "Windows", os: "Windows 10 / 11 (64-bit)", size: "115 MB",
-          file: "downloads/AEVYN-STUDIO-Windows.zip" },
+          file: "https://drive.google.com/drive/folders/1UcoSaifCmkPf9rypkrSlXmqwuJL88eHj?usp=share_link" },
         { platform: "macOS", os: "macOS 11 or later", size: "70 KB",
-          file: "downloads/AEVYN-STUDIO-Mac-Installer.zip",
+          file: "https://drive.google.com/drive/folders/1MmNefQmnJrDUVzGfuuiS0KEnpepgOEPI?usp=share_link",
           note: "Installer script — builds the app on your Mac in a few minutes" }
       ]
     }
